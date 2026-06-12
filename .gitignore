@@ -1,0 +1,9 @@
+# Creator-only — never commit
+SOLVE.md
+
+# Runtime data
+src/logs/auth.log
+
+# Docker volumes / OS
+.DS_Store
+*.swp
